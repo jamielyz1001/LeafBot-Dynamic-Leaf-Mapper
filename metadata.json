@@ -1,0 +1,6 @@
+{
+  "name": "LeafBot: Dynamic Leaf Mapper",
+  "description": "An interactive, bilingual educational sandbox for Global Natural History Day (GNHD) showcasing a small leaf-collecting robot, a dynamic heat map simulator, leaf processing, and eco-packaging conversion.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
